@@ -2282,11 +2282,14 @@
     "R/05-mosaico.R": {
       "checksum": "b390a5615ab7852979fd7a14c06effd0"
     },
+    "R/06-about-content.R": {
+      "checksum": "445a71ccb3fe479d794a7de537484c6a"
+    },
     "README.md": {
       "checksum": "d9caa96f2d5fa8fb554701674751d8c6"
     },
     "app.R": {
-      "checksum": "98d333f56ab6f382bed5ccf20d35738c"
+      "checksum": "dfd5877e937329739e174badab8c6cb8"
     },
     "data/arg_lookups.xlsx": {
       "checksum": "0b43ef65379534b18a38d6ab5c4fde6e"
@@ -2302,6 +2305,12 @@
     },
     "www/estilos.css": {
       "checksum": "f54aec33e78a7c85d536a3e1ab3bdd2e"
+    },
+    "www/publications/eclac-13-countries.png": {
+      "checksum": "4f7f5cd622507607c9b2949dff4b7b72"
+    },
+    "www/publications/eclac-costa-rica.png": {
+      "checksum": "d74ebeb8295924628313fdb842991546"
     }
   },
   "users": null

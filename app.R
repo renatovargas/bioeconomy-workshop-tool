@@ -140,6 +140,11 @@ ui <- page_navbar(
     tags$div(class = "metodo", markdown(readLines("metodo.md", encoding = "UTF-8")))
   ),
 
+  nav_panel(
+    "About", icon = icon("circle-info"),
+    workshop_about("publications/eclac-13-countries.png", "publications/eclac-costa-rica.png")
+  ),
+
   nav_spacer(),
   nav_item(tags$a(class = "nav-link enlace-taller", href = "https://renatovargas.github.io/bioeconomy-workshop/", target = "_blank", icon("arrow-up-right-from-square"), "Workshop")),
   nav_item(tags$div(class = "esc-nav", uiOutput("badge_esc", inline = TRUE), input_switch("usar_esc", "My scenario", FALSE)))
